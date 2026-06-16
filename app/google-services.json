@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "1077357809074",
+    "project_id": "super-bazaar-785cd",
+    "storage_bucket": "super-bazaar-785cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077357809074:android:9ecad0e5a346144cd668ab",
+        "android_client_info": {
+          "package_name": "com.superbazaar.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1077357809074-7hosh9rd6pkj1gmgfvheov8a7pcp8b95.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_MRSPERZ-tttMhKwwHlzJnfP13iLly8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1077357809074-7hosh9rd6pkj1gmgfvheov8a7pcp8b95.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077357809074:android:56b1b4915c5124edd668ab",
+        "android_client_info": {
+          "package_name": "com.superbazaar.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1077357809074-18edqvk0nenb54u3bodj532g0us8h9d5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.superbazaar.app",
+            "certificate_hash": "c91548afbc9d5cf20d539894fa8a768c7589169d"
+          }
+        },
+        {
+          "client_id": "1077357809074-7hosh9rd6pkj1gmgfvheov8a7pcp8b95.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_MRSPERZ-tttMhKwwHlzJnfP13iLly8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1077357809074-7hosh9rd6pkj1gmgfvheov8a7pcp8b95.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077357809074:android:040acf6c1cdafd35d668ab",
+        "android_client_info": {
+          "package_name": "com.superbazaar.vendor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1077357809074-7hosh9rd6pkj1gmgfvheov8a7pcp8b95.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_MRSPERZ-tttMhKwwHlzJnfP13iLly8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1077357809074-7hosh9rd6pkj1gmgfvheov8a7pcp8b95.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
